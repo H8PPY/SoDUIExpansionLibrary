@@ -1,7 +1,8 @@
 # SoD-UIExpansionLibrary
 UIExpansionLibrary is a BepInEx plugin which allows you to add elements and menus into SoD's settings menu.
 
-##Integration
+## Integration
+
 Integrating UIExpansionLibrary into your mod is decently simple, and only requires a few things to get into menu creation.
 > [!NOTE]
 > For certain cases where UIExpansionLibrary does not seem to add your menus, check your Harmony patches! Failed harmony patches may cause the mod not to subscribe to the OptionsLoaded event!

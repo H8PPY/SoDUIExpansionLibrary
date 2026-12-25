@@ -48,7 +48,7 @@ namespace SoD_UIExpansionLibrary
 
             // FIXME: For some reason, the default TabPageAudioVisual element when opening the options menu is hidden
             // I don't know exactly why other than this code, so might as well fix it at some point.
-            if (__instance.name == "TglTabMods")
+            if (__instance.name == "TglTabMods" && __instance.IsChecked()) // Fix from Vision009Crash suggestion.
             {
                 UiAPI.PageHolder?.gameObject.SetActive(true);
 
